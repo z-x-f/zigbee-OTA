@@ -814,19 +814,6 @@
     "hardwareVersionMax": 5
   },
   {
-    "fileName": "ZigUSB_C6.ota",
-    "fileVersion": 324,
-    "fileSize": 696046,
-    "originalUrl": "https://github.com/xyzroe/ZigUSB_C6/releases/download/324/ZigUSB_C6.ota",
-    "url": "https://github.com/Koenkk/zigbee-OTA/raw/master/images1/xyzroe/ZigUSB_C6.ota",
-    "imageType": 4113,
-    "manufacturerCode": 13379,
-    "sha512": "c1358d6d8cc79ab74a7d117cacb897ebc13cc68e7eb4dbdbb4614797e61ca85ab4fc522f70285b6e96f7ab1a0470c3fb3e1f3da7a68c03b57eeee0485069d115",
-    "otaHeaderString": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-    "modelId": "ZigUSB_C6",
-    "releaseNotes": "https://github.com/xyzroe/ZigUSB_C6/releases/tag/324"
-  },
-  {
     "fileName": "128b-0002-0304-700_nodon_sin_2_fw_efr32_V0304.zigbee",
     "fileVersion": 772,
     "fileSize": 415896,
@@ -1860,17 +1847,6 @@
     "otaHeaderString": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
   },
   {
-    "fileName": "100B-0123-01000F00-PixelLumXL-EFR32MG21.zigbee",
-    "fileVersion": 16781056,
-    "fileSize": 434872,
-    "originalUrl": "https://firmware.meethue.com/storage/100b-123/16781056/b1caac1b-b849-477e-8f59-19999215faed/100B-0123-01000F00-PixelLumXL-EFR32MG21.zigbee",
-    "url": "https://github.com/Koenkk/zigbee-OTA/raw/master/images1/Hue/100B-0123-01000F00-PixelLumXL-EFR32MG21.zigbee",
-    "imageType": 291,
-    "manufacturerCode": 4107,
-    "sha512": "eec3c7434edf7f100d51e52e7124748e22b3bf39499bd6d5e11cac48201d5ae99235810a48f4ad790c096c83232ad605ec7acb9efbf7b418f5e562836381466d",
-    "otaHeaderString": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
-  },
-  {
     "fileName": "100B-0127-01001000-MSD-EFR32MG21.zigbee",
     "fileVersion": 16781312,
     "fileSize": 508952,
@@ -1902,5 +1878,29 @@
     "manufacturerCode": 4655,
     "sha512": "95aac7aacb41c9437c9b372bade31c7a1201180c21083cd0ef588ecb9be9208d4d97593528f6ebbe1039d850ee6702eb3f1835488363b30b1a694ac19bf92ae2",
     "otaHeaderString": "EBL VM_SWITCH\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+  },
+  {
+    "fileName": "100B-0123-01001000-PixelLumXL-EFR32MG21.zigbee",
+    "fileVersion": 16781312,
+    "fileSize": 434968,
+    "originalUrl": "https://firmware.meethue.com/storage/100b-123/16781312/32b97341-3707-4880-8aef-3657bf26e51c/100B-0123-01001000-PixelLumXL-EFR32MG21.zigbee",
+    "url": "https://github.com/Koenkk/zigbee-OTA/raw/master/images1/Hue/100B-0123-01001000-PixelLumXL-EFR32MG21.zigbee",
+    "imageType": 291,
+    "manufacturerCode": 4107,
+    "sha512": "755643a0d12ab20869941ed2e12016d1c1e019409424c94f509a75761b78088e83e72c43ea20edc4f50673ab950a79116f53520038e3aca857de51f1b13d3a1e",
+    "otaHeaderString": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+  },
+  {
+    "fileName": "ZigUSB_C6.ota",
+    "fileVersion": 407,
+    "fileSize": 416645,
+    "originalUrl": "https://github.com/xyzroe/ZigUSB_C6/releases/download/407/ZigUSB_C6.ota",
+    "url": "https://github.com/Koenkk/zigbee-OTA/raw/master/images1/xyzroe/ZigUSB_C6.ota",
+    "imageType": 4113,
+    "manufacturerCode": 13379,
+    "sha512": "ec392dc3cde87ac2a6f39d848f38094f7a8a3a2df4818772ec866fdf9af03bcff3d0ec1985a00874a8b9599aaedc89bc7c26ac4c2b5732dcd7d40f6fff8a3a80",
+    "otaHeaderString": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "releaseNotes": "https://github.com/xyzroe/ZigUSB_C6/releases/tag/407",
+    "modelId": "ZigUSB_C6"
   }
 ]
